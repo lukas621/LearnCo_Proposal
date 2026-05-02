@@ -2,3 +2,7 @@
 .gstack/
 _archive (originals)/
 .DS_Store
+*.pdf
+*.docx
+*.pptx
+~$*
