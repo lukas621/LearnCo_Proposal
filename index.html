@@ -262,11 +262,51 @@
     section.block { padding: 16px 0; page-break-inside: avoid; }
   }
   @media (max-width: 900px) {
-    .hero-band h1 { font-size: 30px; }
+    /* Page padding */
+    .page { padding: 0 20px; }
+    .topbar-inner { padding: 10px 16px; }
+    .hero-band { padding: 48px 20px; }
+
+    /* Nav: stack logos above links on mobile */
+    .topbar-inner { flex-wrap: wrap; gap: 6px; padding: 8px 16px; }
+    .brand-pair { width: 100%; }
+    .brand-pair .lc { height: 26px; }
+    .brand-pair .cd { height: 20px; }
+    .nav-links { width: 100%; gap: 12px; overflow-x: auto; -webkit-overflow-scrolling: touch; white-space: nowrap; padding-bottom: 4px; }
+    .nav-links a { font-size: 12px; }
+
+    /* Hero */
+    .hero-band h1 { font-size: 28px; }
+
+    /* Sections */
+    section.block { padding: 40px 0; }
+    .section-title { font-size: 26px; }
+    .section-lead { font-size: 16px; }
+
+    /* Value cards */
     .value-row, .audiences { grid-template-columns: 1fr; }
+
+    /* Phase cards */
     .phase-row.cols-discover, .phase-row.cols-build { grid-template-columns: 1fr; }
     .phase-arrow { display: none; }
-    .matrix { overflow-x: auto; } .matrix table { min-width: 700px; }
+
+    /* Tier comparison table — scrollable */
+    .matrix { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .matrix table { min-width: 700px; }
+
+    /* Timeline table */
+    .timeline-table { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .timeline-table table { min-width: 600px; }
+
+    /* CTA block */
+    .cta-block { padding: 32px 20px; }
+    .cta-block h3 { font-size: 22px; }
+
+    /* Recommendation box */
+    .rec-box { padding: 20px; }
+
+    /* Footer */
+    .footer-inner { flex-direction: column; gap: 8px; text-align: center; }
   }
 
   .reveal { opacity: 0; transform: translateY(12px); transition: opacity .5s ease, transform .5s ease; }
